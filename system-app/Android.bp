@@ -8,6 +8,7 @@ android_app_import {
     name: "SunCamSystem",
     apk: "SunCam.apk",
     presigned: true,
+    enforce_uses_libs: false,
     privileged: false,
     system_ext_specific: false,
     product_specific: false,
