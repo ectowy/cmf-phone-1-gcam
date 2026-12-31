@@ -8,11 +8,11 @@ android_app_import {
     name: "SunCam",
     apk: "SunCam.apk",
     presigned: true,
-    enforce_uses_libs: false,
     privileged: true,
+    enforce_uses_libs: false,
     product_specific: true,
     dex_preopt: {
-        enabled: true,
+        enabled: false,
     },
     overrides: [
         "Aperture",
@@ -39,9 +39,10 @@ android_app_import {
     apk: "SunCam.apk",
     presigned: true,
     privileged: true,
+    enforce_uses_libs: false,
     product_specific: true,
     dex_preopt: {
-        enabled: true,
+        enabled: false,
     },
     optional_uses_libs: [
         "androidx.window.extensions",
