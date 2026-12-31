@@ -21,7 +21,7 @@
 #   TETRIS_GCAM_ENABLE_PROPS   := true|false   (default: true)
 #
 
-TETRIS_GCAM_PATH := $(call my-dir)
+TETRIS_GCAM_PATH := vendor/nothing/tetris-gcam
 TETRIS_GCAM_MODE ?= prebuilt
 
 ifeq ($(TETRIS_GCAM_MODE),prebuilt)
