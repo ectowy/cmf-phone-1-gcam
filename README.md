@@ -35,12 +35,12 @@ ROM builders **do not** need to download `LMC8.4_R18F1.apk` or run `apktool` dur
 ```xml
 <!-- .repo/local_manifests/tetris-gcam.xml -->
 <manifest>
-  <project name="devvsid/cmf-phone-1-gcam" path="vendor/nothing/tetris-gcam" remote="github" revision="main" />
+  <project name="ectowy/cmf-phone-1-gcam" path="vendor/nothing/tetris-gcam" remote="github" revision="main" />
 </manifest>
 ```
 Or manually:
 ```bash
-git clone https://github.com/devvsid/cmf-phone-1-gcam.git vendor/nothing/tetris-gcam
+git clone https://github.com/ectowy/cmf-phone-1-gcam.git vendor/nothing/tetris-gcam
 ```
 
 ### 2. Fetch the ready-to-use `SunCam.apk`
